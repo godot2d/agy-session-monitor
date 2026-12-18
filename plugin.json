@@ -1,0 +1,4 @@
+{
+  "name": "agy-session-monitor",
+  "description": "实时查看当前与最近活跃 Antigravity 会话的步数、上下文体积、模型调用及 5 分钟/1 小时缓存状态，辅助省额度。"
+}
